@@ -1,4 +1,5 @@
-# Sereal Comparison graphs
+
+# Sereal Comparison Graphs
 
 ##  Decoder performance per second
 
