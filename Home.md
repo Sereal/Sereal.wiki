@@ -1,5 +1,7 @@
 # Sereal Comparison graphs
+
 ##  Decoder performance per second
+
 ![array of small hashes with relations ]
 (https://raw.github.com/Sereal/Sereal/master/Perl/performance_diagrams/array%20of%20small%20hashes%20with%20relations%20-%20Decoder%20performance%20per%20second.png)
 
