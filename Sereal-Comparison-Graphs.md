@@ -1,6 +1,3 @@
-
-# Sereal Comparison Graphs
-
 ##  Decoder performance per second
 
 ![array of small hashes with relations ]
