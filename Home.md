@@ -1,1 +1,1 @@
-![Test](https://github.com/Sereal/Sereal/blob/master/Perl/performance_diagrams/array%20of%20small%20hashes%20with%20relations%20-%20Decoder%20performance%20per%20second.png)
+![Test](https://raw.github.com/Sereal/Sereal/master/Perl/performance_diagrams/array%20of%20small%20hashes%20with%20relations%20-%20Decoder%20performance%20per%20second.png)
