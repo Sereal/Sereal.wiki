@@ -1,4 +1,4 @@
-# Sereal Comparison Graphs
+## Sereal Comparison Graphs
 
 Here is a survey of how Sereal stands up against the alternatives.
 
